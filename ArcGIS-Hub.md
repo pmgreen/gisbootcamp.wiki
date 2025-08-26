@@ -13,7 +13,6 @@ Course link: [Build an ArcGIS Hub to Promote Environmental Justice](https://boot
  </details>
  <details>
    <summary>fruits</summary>
- Tree benefits calculated from Davey iTree API. (<a href='https://github.com/pmgreen/gisbootcamp/blob/main/notebooks/get_itree_benefits.ipynb'>Jupyter notebook</a>)
  <img width="85%" alt="2 fruits Knox Trees hub" src="https://github.com/user-attachments/assets/02264fc8-43a7-4706-a905-d9f07b2d5bdc" />
  </details>
  <details>
