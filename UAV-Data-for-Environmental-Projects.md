@@ -1,0 +1,1 @@
+Course link: [Leverage UAV Drone Data for Environmental Projects](https://bootcampgis.com/product/leverage-uav-drone-data-for-environmental-projects/)
