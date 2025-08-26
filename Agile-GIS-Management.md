@@ -1,0 +1,1 @@
+Course link: [Agile Management of a Modern GIS Program](https://bootcampgis.com/product/agile-management-of-a-modern-gis-program/)
