@@ -1,1 +1,22 @@
 Course link: [Build an ArcGIS Hub to Promote Environmental Justice](https://bootcampgis.com/product/build-an-arcgis-hub-to-promote-environmental-justice/)
+
+ArcGIS hub site application screenshots
+<details>
+  <summary>roots</summary>
+<img width="75%" alt="1 roots Knox Trees hub" src="https://github.com/user-attachments/assets/d838377c-0581-4a43-ae03-72093ca3cc37" />
+</details>
+<details>
+  <summary>fruits</summary>
+Tree benefits calculated from Davey iTree API. (<a href='https://github.com/pmgreen/gisbootcamp/blob/main/notebooks/get_itree_benefits.ipynb'>Jupyter notebook</a>)
+<img width="75%" alt="2 fruits Knox Trees hub" src="https://github.com/user-attachments/assets/02264fc8-43a7-4706-a905-d9f07b2d5bdc" />
+</details>
+<details>
+  <summary>branching out (next steps)</summary>
+<img width="75%" alt="3 branches Knox Trees hub" src="https://github.com/user-attachments/assets/89ad8a51-c77d-440f-a397-07e1a8ccfbb8" />
+</details>
+<details>
+  <summary>survey (Survey123)</summary>
+<img width="75%" alt="4 Knox Trees survey form" src="https://github.com/user-attachments/assets/bcc3084c-159a-46f6-a253-301ed76c8e12" />
+</details>
+
+
