@@ -1,0 +1,1 @@
+Course link: [Apply Geospatial Web Tools to Large-scale Forest Planning](https://bootcampgis.com/product/apply-geospatial-web-tools-to-large-scale-forest-planning/)
