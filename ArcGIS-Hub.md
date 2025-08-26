@@ -12,7 +12,7 @@ ArcGIS hub site application screenshots
 > </details>
 > <details>
 >   <summary>branching out</summary>
-> <img width="90%" alt="3 branches Knox Trees hub" src="https://github.com/user-attachments/assets/89ad8a51-c77d-440f-a397-07e1a8ccfbb8" />
+> <img width="100%" alt="3 branches Knox Trees hub" src="https://github.com/user-attachments/assets/89ad8a51-c77d-440f-a397-07e1a8ccfbb8" />
 > </details>
 > <details>
 >   <summary>survey</summary>
