@@ -6,8 +6,10 @@ Course link: [Build an ArcGIS Hub to Promote Environmental Justice](https://boot
 ### scripting
 [Jupyter notebook](https://github.com/pmgreen/gisbootcamp/blob/main/notebooks/get_itree_benefits.ipynb) to ping Davey iTree API
 
-### ArcGIS hub site application (screenshots)
+### ArcGIS hub site application
+[https://knox-trees-pmcg.hub.arcgis.com/](https://knox-trees-pmcg.hub.arcgis.com/)
 
+### Screenshots
 ***
 #### roots (landing page)
 <img width="70%" alt="1 roots Knox Trees hub" src="https://github.com/user-attachments/assets/d838377c-0581-4a43-ae03-72093ca3cc37" />
