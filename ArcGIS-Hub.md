@@ -1,9 +1,9 @@
 Course link: [Build an ArcGIS Hub to Promote Environmental Justice](https://bootcampgis.com/product/build-an-arcgis-hub-to-promote-environmental-justice/)
 
-### design
+### Design
 [schema & survey outline](https://github.com/pmgreen/gisbootcamp/tree/main/arcgis_hub)
 
-### scripting
+### Scripting
 [Jupyter notebook](https://github.com/pmgreen/gisbootcamp/blob/main/notebooks/get_itree_benefits.ipynb) to ping Davey iTree API
 
 ### ArcGIS hub site application
